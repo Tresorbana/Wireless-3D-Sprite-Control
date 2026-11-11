@@ -1,7 +1,9 @@
+import utils.session
 import serial
 import time
 from vpython import box, vector, rate, color, cylinder, compound
 
+import utils.transport
 bluetooth = serial.Serial('COM5', 9600)  
 time.sleep(2)
 body = box(size=vector(1, 1, 1), color=color.cyan, opacity=0.8)
